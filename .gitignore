@@ -1,0 +1,48 @@
+## --------- Core .NET / C# Exclusions ---------
+# Build outputs (binaries and compilation artifacts)
+[Bb]in/
+[Oo]bj/
+[Log]s/
+
+# MSBuild and Roslyn caches
+.csproj.user
+.user
+.suo
+*.userosscache
+*.sln.docstates
+
+## --------- IDE & Editor Settings ---------
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+## --------- ASP.NET Core Specifics ---------
+# Local development environment settings and secrets
+# (NEVER commit actual appsettings.Development.json if it holds production keys)
+xminimal-api-sample/
+wwwroot/lib/
+_ReSharper.*/
+
+# ASP.NET Core User Secrets (Fallback path protection)
+# Windows path: %APPDATA%\Microsoft\UserSecrets\<user_secrets_id>\
+# Mac/Linux path: ~/.microsoft/usersecrets/<user_secrets_id>/
+
+# Publish outputs
+*publish/
+
+## --------- OS & Package Manager leftovers ---------
+# Node modules if using ASP.NET Core Single Page Apps (Angular/React)
+node_modules/
+WebApp/appsettings.Development.json
+WebApp/appsettings.json
