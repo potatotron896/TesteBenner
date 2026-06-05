@@ -44,5 +44,12 @@ _ReSharper.*/
 ## --------- OS & Package Manager leftovers ---------
 # Node modules if using ASP.NET Core Single Page Apps (Angular/React)
 node_modules/
-WebApp/appsettings.Development.json
-WebApp/appsettings.json
+dist/
+*.tsbuildinfo
+.tmp-*.log
+.tmp-*.err
+
+
+## ----- DESCOMENTAR 
+# WebApp/appsettings.Development.json
+# WebApp/appsettings.json

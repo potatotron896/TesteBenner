@@ -21,12 +21,10 @@ public class AppDbContext : DbContext
             entity.Property(contact => contact.Name).
                 HasMaxLength(50).IsRequired();
 
-
             entity.Property(contact => contact.Email)
                 .IsRequired()
                 .HasMaxLength(120);
                 
-
             entity.Property(contact => contact.Phone)
                 .IsRequired()
                 .HasMaxLength(120);
